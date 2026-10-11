@@ -63,6 +63,13 @@ export const ptBR = {
 				bannerAlt:
 					"Página inicial do site Bunnit, mostrando todas as calculadoras disponíveis no site e as vantagens de usá-lo.",
 			},
+			bobolos: {
+				name: "BoBolos",
+				description:
+					"Jogo criado em conjunto com Zixxi para a Conexão Game Jam 2026. A proposta é ensinar multiplização para crianças por meio de uma simulação de confeitaria.",
+				bannerAlt:
+					"Menu inicial do jogo BoBolos, com fundo rosa, nuvens coloridas, confeitos caindo do céu e botões em forma de balões para iniciar, ver créditos ou sair.",
+			},
 		},
 	},
 	footer: {

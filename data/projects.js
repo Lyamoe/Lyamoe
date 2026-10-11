@@ -33,4 +33,11 @@ export const projects = {
 		bannerImage: "../img/bunnit-banner.png",
 		link: "https://lyamoe.github.io/Bunnit/index.html",
 	},
+
+	bobolos: {
+		releaseDate: "2026-10-10",
+		techUsed: ["GML", "Pixel Art"],
+		bannerImage: "../img/bobolos-banner.png",
+		link: "https://zixxi-the-dreamer.itch.io/bobolos",
+	},
 };

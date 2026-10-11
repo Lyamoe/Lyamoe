@@ -63,6 +63,13 @@ export const en = {
 				bannerAlt:
 					"Homepage of the Bunnit website, showing all available calculators.",
 			},
+			bobolos: {
+				name: "BoBolos",
+				description:
+				"Game created with Zixxi for the event Conexão Game Jam 2026. The proposal is to teach multiplication to children through a bakery simulation.",
+				bannerAlt:
+				"BoBolos game starter menu, with pink background, colorful clouds, sprinkles falling from the sky and balloon-shaped buttons to start, see credits or exit.",
+			},
 		},
 	},
 	footer: {
