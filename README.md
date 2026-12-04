@@ -41,6 +41,10 @@ I'm **Lyam**! Currently creating projects in different paths to improve in diffe
   <img src="https://img.shields.io/badge/Roblox_Studio-00A2FF?style=for-the-badge&logo=roblox&logoColor=white" />
 </p>
 
+### 👩‍💻 Stack Progress
+
+[![roadmap.sh](https://roadmap.sh/card/wide/6b11b27858adcade47cde4a1?variant=dark&roadmaps=frontend%2Cgame-developer%2Creact)](https://roadmap.sh)
+
 ---
 
 ## 🌍 Languages
