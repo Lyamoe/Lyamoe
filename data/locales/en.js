@@ -70,6 +70,13 @@ export const en = {
 				bannerAlt:
 				"BoBolos game starter menu, with pink background, colorful clouds, sprinkles falling from the sky and balloon-shaped buttons to start, see credits or exit.",
 			},
+			calculator: {
+				name: "Calculator",
+				description:
+				"A normal math calculator project to develop ReactJS skills, as well as practice logics and edge cases.",
+				bannerAlt:
+				"Homepage of the Calculator website, showing the calculator interface.",
+			},
 		},
 	},
 	footer: {

@@ -70,6 +70,13 @@ export const ptBR = {
 				bannerAlt:
 					"Menu inicial do jogo BoBolos, com fundo rosa, nuvens coloridas, confeitos caindo do céu e botões em forma de balões para iniciar, ver créditos ou sair.",
 			},
+			calculator: {
+				name: "Calculadora",
+				description:
+				"Um projeto de calculadora matemática normal para desenvolver habilidades em ReactJS, bem como praticar lógica e situações de borda.",
+				bannerAlt:
+				"Página inicial do site, mostrando a interface da calculadora.",
+			},
 		},
 	},
 	footer: {

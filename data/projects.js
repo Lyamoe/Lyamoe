@@ -40,4 +40,11 @@ export const projects = {
 		bannerImage: "../img/bobolos-banner.png",
 		link: "https://zixxi-the-dreamer.itch.io/bobolos",
 	},
+
+	calculator: {
+		releaseDate: "2026-12-19",
+		techUsed: ["HTML", "CSS", "JS", "React"],
+		bannerImage: "../img/calculator-banner.png",
+		link: "https://lyamoe.github.io/calculadora/",
+	},
 };
