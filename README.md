@@ -43,7 +43,7 @@ I'm **Lyam**! Currently creating projects in different paths to improve in diffe
 
 ### 👩‍💻 Stack Progress
 
-[![roadmap.sh](https://roadmap.sh/card/wide/6b11b27858adcade47cde4a1?variant=dark&roadmaps=frontend%2Cgame-developer%2Creact)](https://roadmap.sh)
+[![roadmap.sh](https://roadmap.sh/card/wide/6b11b27858adcade47cde4a1?variant=dark&roadmaps=react%2Cfrontend%2Cgit-github)](https://roadmap.sh)
 
 ---
 
